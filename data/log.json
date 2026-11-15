@@ -2,6 +2,49 @@
   "since": "2026-09-01",
   "entries": [
     {
+      "title": "Running in Maçka Park",
+      "url": "https://blog.shab.boo/posts/running-in-macka-park/",
+      "note": "Joining a welcoming running group in Maçka Park lifted me out of a weeks-long slump, turning a 5-kilometer workout into an effortless, inspiring adventure",
+      "date": "2026-11-13",
+      "kind": "post",
+      "source": "auto"
+    },
+    {
+      "date": "2026-11-10",
+      "kind": "release",
+      "repo": "sahne",
+      "title": "sahne v0.3.0",
+      "url": "https://github.com/mehrad77/sahne/releases/tag/v0.3.0",
+      "note": "Sahne 0.3.0: every character in their own voice",
+      "source": "auto"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "release",
+      "repo": "PixelArtPitch",
+      "title": "PixelArtPitch v0.6.0",
+      "url": "https://github.com/mehrad77/PixelArtPitch/releases/tag/v0.6.0",
+      "note": "",
+      "source": "auto"
+    },
+    {
+      "date": "2026-11-08",
+      "kind": "release",
+      "repo": "hippocampus",
+      "title": "hippocampus v0.14.2",
+      "url": "https://github.com/mehrad77/hippocampus/releases/tag/v0.14.2",
+      "note": "",
+      "source": "auto"
+    },
+    {
+      "date": "2026-11-07",
+      "kind": "repo",
+      "title": "PixelArtPitch",
+      "url": "https://github.com/mehrad77/PixelArtPitch",
+      "note": "Short pixel-art pitch videos made by a crew of AI agents while you watch, steer and pick",
+      "source": "auto"
+    },
+    {
       "date": "2026-10-27",
       "kind": "repo",
       "title": "kumru",
