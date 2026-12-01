@@ -2,6 +2,23 @@
   "since": "2026-09-01",
   "entries": [
     {
+      "date": "2026-11-25",
+      "kind": "release",
+      "repo": "gamescrobller-mac",
+      "title": "gamescrobller-mac v0.2.0",
+      "url": "https://github.com/mehrad77/gamescrobller-mac/releases/tag/v0.2.0",
+      "note": "GameScrobbler for Mac 0.2.0",
+      "source": "auto"
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "repo",
+      "title": "gamescrobller-mac",
+      "url": "https://github.com/mehrad77/gamescrobller-mac",
+      "note": "A macOS menu bar app that scrobbles the games you play on your Mac (Apple Arcade, Mac App Store, Steam) to GameScrobbler",
+      "source": "auto"
+    },
+    {
       "title": "Running in Maçka Park",
       "url": "https://blog.shab.boo/posts/running-in-macka-park/",
       "note": "Joining a welcoming running group in Maçka Park lifted me out of a weeks-long slump, turning a 5-kilometer workout into an effortless, inspiring adventure",
